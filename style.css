@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #050505; /* Fundo escuro */
+  overflow: hidden; /* Remove barras de rolagem */
+  font-family: 'Courier New', Courier, monospace;
+}
+
+#container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+.title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: rgba(255, 255, 255, 0.1); /* Texto transparente/esmaecido */
+  font-size: 5rem;
+  z-index: 0;
+  letter-spacing: 10px;
+}
+
+/* Estilo do floco de neve */
+.snowflake {
+  position: absolute;
+  background-color: white;
+  border-radius: 50%;
+  width: 4px; /* Tamanho base */
+  height: 4px;
+  top: 0;
+  z-index: 1;
+}
